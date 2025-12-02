@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #0f1a2c;
+}
+
+.contenedor {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.contenido {
+  text-align: center;
+  max-width: 1000px;
+  width: 100%;
+}
+
+/* Logo */
+.logo-principal {
+  width: 45vw;
+  max-width: 400px;
+  min-width: 220px;
+  margin-bottom: 15px;
+}
+
+/* Eslogan */
+.slogan {
+  font-size: 1.9rem;
+  color: #2b2b2b;
+  margin-bottom: 30px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #0d6efd;
+  color: #ffffff;
+  padding: 14px 24px;
+  text-decoration: none;
+  font-size: 1rem;
+  border-radius: 10px;
+  min-width: 220px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0a58ca;
+  transform: scale(1.05);
+}
+
+/* Redes */
+.redes p {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #2b2b2b;
+}
+
+.iconos-redes {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.iconos-redes img {
+  width: 55px;
+  height: 55px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.iconos-redes img:hover {
+  transform: scale(1.2);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .logo-principal {
+    width: 85vw;
+  }
+
+  .slogan {
+    font-size: 1.4rem;
+  }
+
+  .btn {
+    min-width: 100%;
+  }
+
+  .iconos-redes img {
+    width: 45px;
+    height: 45px;
+  }
+}
